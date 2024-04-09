@@ -25,7 +25,7 @@ Here is my Text.
 
 <div align="left">
 <a href="https://www.youtube.com/watch?v=Ny0T2R-UGxo">
-<img src="https://img.youtube.com/watch?v=Ny0T2R-UGxo/o.jpg"style="width:100%;">
+<img src="https://pngimg.com/uploads/birds/birds_PNG104.png"style="width:100%;">
 </a>
 </div>
 
