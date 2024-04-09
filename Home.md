@@ -23,7 +23,7 @@
 
 <div align="left">
 <a href="https://www.youtube.com/watch?v=Ny0T2R-UGxo">
-<img src="http://pluspng.com/img-png/tiny-flowers-png-download-596.png"style="width:50%;">
+<img src="http://pluspng.com/img-png/tiny-flowers-png-download-596.png"style="width:50%">
 </a>
 </div>
 
